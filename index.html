@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>可乐开车 Kele Driving</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game-wrap">
+  <canvas id="game"></canvas>
+
+  <!-- 顶部信息栏 -->
+  <div id="hud-top">
+    <div id="level-badge">第 <span id="level-num">1</span> 关</div>
+    <div id="star-badge">⭐ <span id="star-num">0</span> / <span id="star-total">10</span></div>
+    <div class="hud-right">
+      <div id="total-badge">🌟 <span id="total-star">0</span></div>
+      <button id="btn-mute" title="声音">🔊</button>
+    </div>
+  </div>
+
+  <!-- 触屏方向按钮 -->
+  <div id="touch-controls">
+    <button class="steer-btn" id="btn-left">⬅️</button>
+    <button class="steer-btn" id="btn-horn">📣</button>
+    <button class="steer-btn" id="btn-right">➡️</button>
+  </div>
+
+  <!-- 开始界面 -->
+  <div class="overlay show" id="screen-start">
+    <div class="panel">
+      <h1>🚗 可乐开车</h1>
+      <p class="sub">Kele Driving</p>
+      <p class="tip">开着小汽车在公园里兜风，<br>把天上掉下来的星星 ⭐ 全部捡回来吧！</p>
+      <button class="big-btn" id="btn-start">▶ 出发！</button>
+      <p class="tip small">电脑：← → 转弯，↑ 加速　|　手机：按住屏幕下方的箭头</p>
+    </div>
+  </div>
+
+  <!-- 过关界面 -->
+  <div class="overlay" id="screen-win">
+    <div class="panel">
+      <h1>🎉 太棒了！</h1>
+      <p class="tip" id="win-info"></p>
+      <button class="big-btn" id="btn-next">➡ 下一关</button>
+    </div>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
